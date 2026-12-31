@@ -15,6 +15,20 @@ Bit and Byte challenges two players to work together, solve puzzles, navigate ob
 - Keyboard and controller support
 - Controller-based menu navigation
 - Custom game environments and user interfaces
+  
+## Gameplay Gallery
+
+### Main Menu
+![Main Menu](main-menu.png)
+
+### Cooperative Gameplay
+![Gameplay](gameplay.png)
+
+### Puzzle Design
+![Puzzle Design](puzzle.png)
+
+### Boss Encounter
+![Boss Encounter](boss-fight.png)
 
 ## Technical Highlights
 
