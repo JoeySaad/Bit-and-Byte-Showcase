@@ -19,16 +19,16 @@ Bit and Byte challenges two players to work together, solve puzzles, navigate ob
 ## Gameplay Gallery
 
 ### Main Menu
-![Main Menu](main-menu.png)
+![Main Menu](main-menu.png.png)
 
 ### Cooperative Gameplay
-![Gameplay](gameplay.png)
+![Gameplay](gameplay.png.png)
 
 ### Puzzle Design
-![Puzzle Design](puzzle.png)
+![Puzzle Design](puzzle.png.png)
 
 ### Boss Encounter
-![Boss Encounter](boss-fight.png)
+![Boss Encounter](boss-fight.png.png)
 
 ## Technical Highlights
 
